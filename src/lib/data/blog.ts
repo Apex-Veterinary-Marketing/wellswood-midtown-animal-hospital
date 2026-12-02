@@ -20,7 +20,12 @@ export function isPublished(post: CollectionEntry<"blog">, now = new Date()) {
 
 export async function getAllPosts() {
   const posts = await getCollection("blog", (post) => showScheduled || isPublished(post));
-  return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+  // Imported Webflow posts without a Date field sort by their Created On time, as on the old site.
+  const key = (p: CollectionEntry<"blog">) => (p.data.webflowCreatedOn ? Date.parse(p.data.webflowCreatedOn) : p.data.pubDate.valueOf());
+  // HVSE: 30 posts share one Created On (bulk import); Webflow breaks the tie by Last Published (newest first)
+  const tie = (p: CollectionEntry<"blog">) => (p.data.webflowLastPublished ? Date.parse(p.data.webflowLastPublished) : 0);
+  // Rapides/Sandbridge: the live Blogs list sorts by the Date field (pubDate), newest first; same-day ties by Created On
+  return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || key(b) - key(a) || tie(b) - tie(a));
 }
 export async function getPostBySlug(slug: string) {
   const post = await getEntry("blog", slug);

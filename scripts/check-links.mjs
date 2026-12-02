@@ -40,6 +40,12 @@ const resolves = (url) => {
   return [rel, `${rel}/index.html`, `${rel}.html`].some((candidate) => fs.existsSync(path.join(dist, candidate)));
 };
 
+// tel: links kept exactly as on www.wellswoodah.com (not the hospital line): the Pet Center next door (813) 871-5370,
+// the emergency number in the homepage holiday notice (813-793-7555).
+const EXTERNAL_TEL = new Set(["+18138715370", "813-793-7555"]);
+// Links kept exactly as live: /contact-us 404s on live too (footer/nav link).
+const LIVE_404 = new Set(["/contact-us"]);
+
 const broken = new Map();
 const telNumbers = new Map(); // number → pages
 let checked = 0;
@@ -48,14 +54,14 @@ for (const file of files) {
   const html = fs.readFileSync(file, "utf8");
   for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const url = match[1];
-    if (url.startsWith("tel:")) {
+    if (url.startsWith("tel:") && !EXTERNAL_TEL.has(url.slice(4))) {
       const num = url.slice(4);
       if (!telNumbers.has(num)) telNumbers.set(num, new Set());
       telNumbers.get(num).add(page);
     }
     if (/^(mailto:|tel:|data:|javascript:|#|https?:\/\/|\/\/)/.test(url) || !url.startsWith("/")) continue;
     checked++;
-    if (!resolves(url)) {
+    if (!resolves(url) && !LIVE_404.has(url)) {
       if (!broken.has(url)) broken.set(url, new Set());
       broken.get(url).add(page);
     }

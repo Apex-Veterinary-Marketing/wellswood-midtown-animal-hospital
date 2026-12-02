@@ -1,0 +1,287 @@
+{
+  "/404": {
+    "file": "404.html",
+    "title": "Not Found",
+    "description": "",
+    "pageId": "619697e9733f93e562d514db",
+    "chromeless": true,
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/bathing": {
+    "file": "bathing.html",
+    "title": "Bathing | Wellswood Midtown Animal Hospital",
+    "description": "Our bathing service is perfect for dogs who need a refreshing clean without a full grooming session. Call us today and schedule your appointment.",
+    "pageId": "69a85a9fe7ee6ecaf885e5e0",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/blog": {
+    "file": "blog.html",
+    "title": "News | The Latest in Vet Care in Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Stay Updated With The Latest News And Information In Veterinary Care In Tampa, FL In Wellswood Midtown Animal Hospital, We Make Sure You're In The Know With Relevant And Informative Articles!",
+    "pageId": "619697e9733f93e268d514f2",
+    "headStyles": "@media (min-width:992px) {html.w-mod-js:not(.w-mod-ix) [data-w-id=\"13a3cbd0-a6c0-0233-f934-54ecbcda38ed\"] {opacity:0;}}@media (max-width:991px) and (min-width:768px) {html.w-mod-js:not(.w-mod-ix) [data-w-id=\"13a3cbd0-a6c0-0233-f934-54ecbcda38ed\"] {opacity:0;}}\n\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/client-feedback": {
+    "file": "client-feedback.html",
+    "title": "Client Feedback I Wellswood Midtown Animal Hospital",
+    "description": "Feel Free To Leave Us Your Feedback So We Can Continue To Provide Highly-Rated Veterinary Care In Tampa, FL.",
+    "pageId": "619697e9733f932023d514f4",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/companion-laser-therapy": {
+    "file": "companion-laser-therapy.html",
+    "title": "Companion Laser Therapy I Wellswood Midtown Animal Hospital",
+    "description": "Same Day Appointments Available for Laser Therapy in in Tampa. Our Compassionate & Caring Staff Will Be Ready.",
+    "pageId": "61ae9ef46198b31e0543be35",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/general-requests": {
+    "file": "general-requests.html",
+    "title": "Have General Questions For Our Staff? | Wellswood Midtown Animal Hospital",
+    "description": "Do You Have General Questions About Your Pet's Health? We Provide Exceptional Veterinary Care Services in Tampa, FL And Can Answer Any Question.",
+    "pageId": "619697e9733f936966d51500",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/grooming": {
+    "file": "grooming.html",
+    "title": "Grooming | Wellswood Midtown Animal Hospital",
+    "description": "Our grooming packages focus on keeping coats healthy, manageable, and looking great. Call us today and schedule your appointment.",
+    "pageId": "69a888499545f305b2b6d5e8",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/howd-we-do": {
+    "file": "howd-we-do.html",
+    "title": "How'd we do I Wellswood Midtown Animal Hospital",
+    "description": "Dr. Gustavo Giovannetti Is A Highly-rated, experienced, Doctor! Our Staff Treats Your Pet Like One Of Their Own. Call Us Today & Schedule Your Appointment.",
+    "pageId": "619697e9733f937aa6d51514",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/make-an-appointment": {
+    "file": "make-an-appointment.html",
+    "title": "Make An Appointment I Wellswood Midtown Animal Hospital in Tampa, FL",
+    "description": "We Provide Exceptional Veterinary Care Services in Tampa, FL. Call or Visit Us Today An Make Your Appointment!",
+    "pageId": "619697e9733f9321b9d51550",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n\ndiv#ui-datepicker-div.ui-datepicker.ui-widget.ui-widget-content.ui-helper-clearfix.ui-corner-all{z-index: 2222 !important;}"
+  },
+  "/meet-the-team": {
+    "file": "meet-the-team.html",
+    "title": "Meet Our Doctor | Dr. Gustavo Giovannetti | Wellswood Midtown Animal Hospital",
+    "description": "Dr. Gustavo Giovannetti Is A Highly-rated, experienced, Doctor! Our Staff Treats Your Pet Like One Of Their Own. Call Us Today & Schedule Your Appointment.",
+    "pageId": "619697e9733f93091dd51551",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/office-policies": {
+    "file": "office-policies.html",
+    "title": "Policies & Forms | Wellswood Midtown Animal Hospital in Tampa, FL",
+    "description": "Access our patient forms, address update form here. At Wellswood Midtown Animal Hospital In Tampa, FL we make pet care simple and stress-free.",
+    "pageId": "619697e9733f93488bd51554",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/payment-options": {
+    "file": "payment-options.html",
+    "title": "Payment Options | Wellswood Midtown Animal Hospital",
+    "description": "",
+    "pageId": "61aaa121294dfb8fa5f357ba",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/pet-gallery": {
+    "file": "pet-gallery.html",
+    "title": "Pet Photo Gallery I Wellswood Midtown Animal Hospital",
+    "description": "Check Out Our Client's Pets Before-and-After Photos. Veterinary Hospital In Tampa, FL. Call Us Today & Schedule Your Appointment.",
+    "pageId": "69dd107e9c3f8a8065e630b5",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/pet-hospital-tour": {
+    "file": "pet-hospital-tour.html",
+    "title": "Clinic Photos Of Our Veterinary Clinic In Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Check Out Our Veterinary Hospital In Tampa, FL. We provide exceptional veterinary care services at your home. Call or visit us today at (813) 877-1979!",
+    "pageId": "619697e9733f937653d514f5",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/pet-limo": {
+    "file": "pet-limo.html",
+    "title": "Pet Limo | Wellswood Midtown Animal Hospital",
+    "description": "Pet Limo is a transportation service for those who are unable to transport their pets to their appointment. Call us today to book your ride.",
+    "pageId": "61aaa56412d390554c8e9f48",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/policies/address-change": {
+    "file": "policies__address-change.html",
+    "title": "Change of Address Form I Wellswood Midtown Animal Hospital in Tampa, FL",
+    "description": "Moved or changed your phone number? Update your contact info quickly using our online form so we can always keep your pet’s medical records up to date.",
+    "pageId": "619697e9733f935ff3d514f0",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n\ndiv#ui-datepicker-div.ui-datepicker.ui-widget.ui-widget-content.ui-helper-clearfix.ui-corner-all{z-index: 2222 !important;}"
+  },
+  "/policies/new-client": {
+    "file": "policies__new-client.html",
+    "title": "New Client Form I Wellswood Midtown Animal Hospital",
+    "description": "Prepare for your pet's appointment in Tampa, FL. Find our client forms online so we can focus entirely on your pet.",
+    "pageId": "619697e9733f9340f8d51552",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/reviews": {
+    "file": "reviews.html",
+    "title": "Reviews | Wellswood Midtown Animal Hospital",
+    "description": "See why local pet parents trust us! Read reviews from our community and discover how our highly-rated team treats every pet like one of our own.",
+    "pageId": "64cd4b1d86f25148606c882e",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/dental-care/dog-cat-teeth-cleanings-in-tampa": {
+    "file": "services__dental-care__dog-cat-teeth-cleanings-in-tampa.html",
+    "title": "Dog & Cat Dental Cleanings In Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Do You Need A Dog Or Cat Teeth Cleaning In Tampa? We've Got You Covered. Your Pet's Dental Health Our Top Priority. Call Us Today!",
+    "pageId": "619697e9733f93b050d514fb",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/dental-care/pet-dental-surgery-in-tampa": {
+    "file": "services__dental-care__pet-dental-surgery-in-tampa.html",
+    "title": "High-Quality Dog & Cat Dental Surgery In Tampa, FL  | Wellswood Midtown Animal Hospital",
+    "description": "Do You Need Dog Or Cat Dental Surgery In Tampa, FL. We've Got You Covered. We Have Veterinarian Trained in Dentistry. Call Us Today At (813) 877-1979!",
+    "pageId": "619697e9733f9337ddd51558",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/dental-care/veterinary-tooth-extractions-in-tampa": {
+    "file": "services__dental-care__veterinary-tooth-extractions-in-tampa.html",
+    "title": "High-Quality Pet Tooth Extractions at a Vet Near You I Wellswood Midtown Animal Hospital",
+    "description": "High-Quality Pet Tooth Extractions Are Performed By Our Qualified Veterinarian In Tampa. Removing Visible Teeth Is A Simple Extraction. Call Us Today!",
+    "pageId": "619697e9733f93662dd51569",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/dental-radiographs-in-tampa": {
+    "file": "services__dental-radiographs-in-tampa.html",
+    "title": "Dental Radiographs I Wellswood Animal Hospital",
+    "description": "Looking For Dog or Cat Digital Radiology In Tampa? We've Got You Covered! We Offer High-Quality Veterinary Services. Call Us Today!",
+    "pageId": "61b92227271c6e756d30980b",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/dog-cat-vaccinations-in-tampa": {
+    "file": "services__dog-cat-vaccinations-in-tampa.html",
+    "title": "Puppy & Adult Pet Vaccinations In Tampa I Wellswood Midtown Animal Hospital",
+    "description": "Looking For Puppy Vaccinations In Tampa? We've Got You Covered! We Offer High-Quality Veterinary Services. Call Us Today!",
+    "pageId": "619697e9733f931fc2d514fc",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/pet-allergy-testing-in-tampa": {
+    "file": "services__pet-allergy-testing-in-tampa.html",
+    "title": "Pet Allergy Testing I Wellswood Midtown Animal Hospital",
+    "description": "We Offer dermatology examinations In Tampa Which Are Essential To Preventative Pet Care. Call And Make An Appointment. Call Us Today!",
+    "pageId": "619697e9733f93c708d51556",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/pet-digital-veterinary-radiology-in-tampa": {
+    "file": "services__pet-digital-veterinary-radiology-in-tampa.html",
+    "title": "Veterinary Digital Radiology In Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Looking For Dog or Cat Digital Radiology In Tampa? We've Got You Covered! We Offer High-Quality Veterinary Services. Call Us Today!",
+    "pageId": "619697e9733f931556d51559",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/pet-electrocardiograms-in-tampa": {
+    "file": "services__pet-electrocardiograms-in-tampa.html",
+    "title": "Pet Electrocardiograms I Wellswood Midtown Animal Hospital",
+    "description": "Ensure your pet’s heart health with an electrocardiogram (ECG). Our team provides comprehensive heart assessments to detect irregularities like arrhythmias and other heart conditions.",
+    "pageId": "619697e9733f934f8fd51526",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/pet-laboratory-diagnostics-in-tampa": {
+    "file": "services__pet-laboratory-diagnostics-in-tampa.html",
+    "title": "Pet Diagnostics Lab | Wellswood Midtown Animal Hospital in Tampa, FL",
+    "description": "For Quick And Reliable Results We Have an In-House Diagnostic Lab To Run Results. A Faster Process For Your Veterinary Care In Tampa, FL.",
+    "pageId": "619697e9733f933751d5155b",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/prp-therapy-for-pets": {
+    "file": "services__prp-therapy-for-pets.html",
+    "title": "PRP Therapy for Pets | Wellswood Animal Hospital",
+    "description": "Platelet-Rich Plasma (PRP) therapy at Wellswood Animal Hospital uses your pet’s own natural growth factors to support healing, reduce inflammation, and help treat orthopedic conditions and injuries.",
+    "pageId": "69af316b84122a3054fe30ff",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/surgery/cancer-surgery": {
+    "file": "services__surgery__cancer-surgery.html",
+    "title": "Cancer Surgery I Wellswood Animal Hospital",
+    "description": "Looking For Cancer Surgery Services In Tampa? We've Got You Covered! We Offer Low-Cost Veterinary Services. Call Us Today!",
+    "pageId": "61b915113ff45868ed14ea78",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/surgery/pet-ear-surgery-in-tampa": {
+    "file": "services__surgery__pet-ear-surgery-in-tampa.html",
+    "title": "Pet Ear Surgery I Wellswood Animal Hospital",
+    "description": "Looking For Ear Surgery Services In Tampa? We've Got You Covered! We Offer Low-Cost Veterinary Services. Call Us Today!",
+    "pageId": "61b91f37f77f052e106728c3",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/surgery/pet-internal-surgery-in-tampa": {
+    "file": "services__surgery__pet-internal-surgery-in-tampa.html",
+    "title": "Pet Internal Surgery I Wellswood Animal Hospital",
+    "description": "Looking For Cancer Surgery Services In Tampa? We've Got You Covered! We Offer Low-Cost Veterinary Services. Call Us Today!",
+    "pageId": "61b918ff8fe93577d9f5210e",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/surgery/spay-neuter-in-tampa": {
+    "file": "services__surgery__spay-neuter-in-tampa.html",
+    "title": "High-Quality Spay & Neuter in Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Looking For Spay Or Neuter Services In Tampa? We've Got You Covered! We Offer Low-Cost Veterinary Services. Call Us Today!",
+    "pageId": "619697e9733f9382cdd51562",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/veterinary-ultrasounds-in-tampa": {
+    "file": "services__veterinary-ultrasounds-in-tampa.html",
+    "title": "High-Quality Veterinary Ultrasounds | Vet Clinic in Tampa, FL",
+    "description": "Same Day Appointments Available for Vet Ultrasounds  in in Tampa. Our Compassionate & Caring Staff Will Be Ready.",
+    "pageId": "619697e9733f934845d5156a",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/services/veterinary-wellness-examinations-in-tampa": {
+    "file": "services__veterinary-wellness-examinations-in-tampa.html",
+    "title": "High-Quality Pet Examinations In Tampa |  Wellswood Midtown Animal Hospital",
+    "description": "We Offer Routine Examinations In Tampa Which Are Essential To Preventative Pet Care. Call And Make An Appointment. Call Us Today!",
+    "pageId": "619697e9733f93687dd5156b",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/veterinarian-reviews": {
+    "file": "veterinarian-reviews.html",
+    "title": "Petsimonials | Wellswood Midtown Animal Hospital",
+    "description": "Don’t just take our word for it. Read honest reviews and testimonials from our clients about our compassionate, top-rated veterinary care.",
+    "pageId": "61aab1fe3ae6065dbd06edd1",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/veterinary-resources": {
+    "file": "veterinary-resources.html",
+    "title": "Veterinary Resources | Wellswood Midtown Animal Hospital",
+    "description": "Our team has taken time to read through and evaluate some veterinary websites which provide accurate and trustworthy information. Click to read more.",
+    "pageId": "61aa9e72ec8f8a5eb05c4eca",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/veterinary-services-in-tampa": {
+    "file": "veterinary-services-in-tampa.html",
+    "title": "Our Services I Wellswood Midtown Animal Hospital",
+    "description": "Discover the comprehensive veterinary services we offer to keep your pet happy and healthy. Highly-rated care tailored to your furry family member.",
+    "pageId": "619697e9733f93f7fbd51561",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/wellswood-wellness-plans": {
+    "file": "wellswood-wellness-plans.html",
+    "title": "Wellswood Wellness Plans | Wellswood Midtown Animal Hospital",
+    "description": "Wellswood Wellness Plans are different bundle options that help you save money on preventative healthcare for your pet in Tampa, FL.",
+    "pageId": "61aea15eba90ff06f23ec2e4",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/what-to-expect": {
+    "file": "what-to-expect.html",
+    "title": "What To Expect I Wellswood Midtown Animal in Tampa, FL",
+    "description": "At Wellswood Midtown Animal Hospital, we have assembled an expert team of veterinary professionals to bring you the best possible healthcare for your pet.",
+    "pageId": "619697e9733f934efdd5156c",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "/": {
+    "file": "index.html",
+    "title": "High-Quality Vet Hospital in Tampa, FL | Wellswood Midtown Animal Hospital",
+    "description": "Did You Search For \"Vet Near Me\"? We've Got You Covered. Wellswood Midtown Animal Hospital Has Quality Vet Care In Tampa.",
+    "pageId": "619697e9733f935c63d51493",
+    "headStyles": "\nhtml {\n  text-rendering: optimizeLegibility;\n  -webkit-font-smoothing: antialiased; \n  font-smooth: always;\n  }\n \n  .page-rt ul {\n    padding-left: .5em;\n\tlist-style: none;\n  }\n  .page-rt ul li {\n \tposition: relative;\n    padding-left: 2em;\n    list-style: none;         \n    vertical-align: top;      \n    margin-top:1em;\n    margin-bottom:1em;\n  }\n  .page-rt ul li:before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc981c8f4382194df1_icon-paw2.svg');\n      position: absolute;\n      top: -0.375em;\n      bottom: auto;\n      left: 0;\n      right: auto;\n      font-weight: bold;\n      font-size: 2em;\n      width:.6em;\n  }\n\n  .page-rt ul li:nth-child(odd)::before {\n      content: url('https://cdn.prod.website-files.com/619697e9733f930d8dd51494/61be5ccc91144d6a6256a704_icon-paw.svg');\n  }\n\n   \n"
+  },
+  "__postSample": {
+    "route": "/blog/advanced-pet-diagnostics-radiology-and-ultrasound-services",
+    "pageId": "619697e9733f93f65bd514f8"
+  }
+}

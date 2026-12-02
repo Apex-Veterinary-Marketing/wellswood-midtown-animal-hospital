@@ -20,6 +20,7 @@ export interface SiteInfo {
   // src/lib/utils/phone.ts, never by hand (check:links enforces one number).
   phoneNumber?: string;
   callTrackingNumber?: string; // e.g. "+18635914728" — dialed, never displayed
+  ownNumberAliases?: string[]; // last 10 digits of mistyped live tel: links that also mean the practice line
   email?: string;
   address?: string; // street line — see showStreetAddress
   addressLine2?: string; // "City, ST 00000"
@@ -80,32 +81,26 @@ export interface SiteInfo {
 // so components/pages have something real to render while the skeleton is
 // being built and reviewed.
 export const siteInfo: SiteInfo = {
-  practiceName: "[Practice Name]",
-  phoneNumber: "(000) 000-0000",
-  email: "hello@example.com",
-  address: "123 Main St",
-  addressLine2: "[City, ST 00000]",
-  bookingUrl: "/appointment-request",
-  bookingLabel: "Book Now",
-  cityState: "[City, ST]",
-  hours: "<p>Mon&ndash;Fri: 8am&ndash;6pm<br>Sat: 9am&ndash;1pm<br>Sun: Closed</p>",
-  // Exactly 160 characters — replace during client intake with real copy.
-  footerAbout:
-    "[Practice Name] provides compassionate, high-quality veterinary care for dogs, cats, and other companion animals throughout [City, ST] and the surrounding area.",
-  // Example values — replace during client intake. Kept non-empty (same
-  // reasoning as the other placeholder fields above) so ReputationWidget's
-  // "leave a public review" stage actually has links to render instead of
-  // silently filtering all three out.
-  googleReviewsLink: "https://g.page/r/example/review",
-  facebookReviewsLink: "https://www.facebook.com/example/reviews",
-  yelpReviewLink: "https://www.yelp.com/biz/example",
-  googleRating: 4.8, // example value — matches the real V2 export's placeholder rating
-  googleReviewCount: 120, // example value only, not sourced from anywhere real
-  url: "https://example.com", // REPLACE with the real domain before launch — see the field comment above
-  // Placeholder mark + wordmark (scripts/generate-logo-placeholders.mjs) —
-  // proves Header's crossfade renders end-to-end. REPLACE both with the
-  // client's real logo files before launch (same public/ paths, or update
-  // these to point at new ones).
-  logoWhite: "/logo-white.svg",
-  logoColor: "/logo-color.svg",
+  practiceName: "Wellswood Midtown Animal Hospital",
+  phoneNumber: "(813) 877-1979",
+  callTrackingNumber: "+18135444516", // the tel: links on the live site dial this number
+  ownNumberAliases: ["8138771979"],
+  address: "4129 N Armenia Ave # A",
+  addressLine2: "Tampa, FL 33607",
+  addressLocality: "Tampa",
+  addressRegion: "FL",
+  postalCode: "33607",
+  addressLink: "https://goo.gl/maps/Rdk8cydLXNSzTtYr8",
+  cityState: "Tampa, FL",
+  businessDescription: "AAHA animal hospital in Tampa, FL: wellness exams, vaccinations, dental care, surgery, diagnostics, laser and PRP therapy.",
+  hours: "<p>Monday - Thursday (8AM to 5:30PM)<br>Friday (8AM to 3PM)</p>",
+  openingHoursSpecification: [
+    { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"], opens: "08:00", closes: "17:30" },
+    { dayOfWeek: ["Friday"], opens: "08:00", closes: "15:00" },
+  ],
+  googleReviewsLink: "https://search.google.com/local/writereview?placeid=ChIJL7T2x_LDwogRTN_OcWRPUxg",
+  googleWidgetId: "ChIJL7T2x_LDwogRTN_OcWRPUxg",
+  url: "https://www.wellswoodah.com",
+  logoColor: "/images/site/633c5d5be259e1fa156172f1_New_Logo.svg",
+  logoWhite: "/images/site/61a98c301b40a3679c6739c5_logo-white.svg",
 };

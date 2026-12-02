@@ -1,0 +1,45 @@
+/* Site-wide custom code from the Webflow project settings (head code), ported as-is (same rule order), www.wellswoodah.com.
+   Values that the token contract treats as literals (colors, timings) are not used here. */
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-smooth: always;
+}
+
+/* Custom bullets: alternating paw icons */
+.page-rt ul {
+  padding-left: .5em;
+  list-style: none;
+}
+.page-rt ul li {
+  position: relative;
+  padding-left: 2em;
+  list-style: none;
+  vertical-align: top;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+.page-rt ul li:before {
+  content: url('/images/site/61be5ccc981c8f4382194df1_icon-paw2.svg');
+  position: absolute;
+  top: -0.375em;
+  bottom: auto;
+  left: 0;
+  right: auto;
+  font-weight: bold;
+  font-size: 2em;
+  width: .6em;
+}
+.page-rt ul li:nth-child(odd)::before {
+  content: url('/images/site/61be5ccc91144d6a6256a704_icon-paw.svg');
+}
+
+/* Webflow badge */
+.w-webflow-badge {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+/* Astro renders <main> around each page's sections; keep it out of the layout. */
+main#main-content { display: contents; }
