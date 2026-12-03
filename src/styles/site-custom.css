@@ -43,3 +43,37 @@ html {
 
 /* Astro renders <main> around each page's sections; keep it out of the layout. */
 main#main-content { display: contents; }
+
+/* QA 2026-12-03 — phones (callbar ≤767px): UserWay INSIDE the callbar, centered in its empty 5th slot right after
+   "Contact Us" (slot = last 10% of the bar: 4 links × 71px from 10px). The visible button (.uai) sits 32px right of
+   the wrapper's "left" value → left = slot center + 22px. Live had it over "Contact Us". */
+@media screen and (max-width: 767px) {
+  html body .uwy.userway_p1 .userway_buttons_wrapper { top: auto !important; right: auto !important; left: calc(90vw + 14px) !important; bottom: 18px !important; }
+}
+
+/* No overlapping elements (QA 2026-12-03, as on Renuva): UserWay sits inside the callbar on phones and would cover
+   the How'd We Do popup / lightbox — hide it while one of them is open. */
+body:has(.rm-wrapper[style*="display: flex"]) .userway_buttons_wrapper,
+body:has(.rm-wrapper[style*="display: block"]) .userway_buttons_wrapper,
+body:has(.w-lightbox-backdrop) .userway_buttons_wrapper { display: none !important; }
+
+/* How'd We Do popup never taller than the screen (QA checklist, as on Bradley Hills/Renuva): after Dislike the GF form
+   made the modal taller than short screens (close X off-screen). The modal is capped in vh and its content scrolls. */
+.rm-wrapper .rm-modal-wrapper {
+  min-height: min(400px, calc(100vh - 14em));
+  max-height: calc(100vh - 14em);
+  max-height: calc(100dvh - 14em);
+  align-items: flex-start;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.rm-wrapper .rm-modal-wrapper > .rm-content { margin-top: auto; margin-bottom: auto; }
+@media screen and (max-width: 479px) {
+  .rm-wrapper .rm-modal-wrapper {
+    min-height: 0;
+    max-height: min(80vh, calc(100vh - 8em));
+    max-height: min(80dvh, calc(100dvh - 8em));
+  }
+}

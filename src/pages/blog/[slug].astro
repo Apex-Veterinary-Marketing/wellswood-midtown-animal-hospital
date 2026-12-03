@@ -25,7 +25,9 @@ const thumb = await thumbUrl(post, Number.MAX_SAFE_INTEGER);
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const isHtml = post.data.bodyFormat === "html";
-const body = isHtml ? withTrackingPhone(await unlinkScheduledArticles(post.body ?? ""), site) : "";
+// Live renders every rich-text post body as "…</p> </div>" (a trailing space before the wrapper close).
+const rawTail = " ";
+const body = isHtml ? withTrackingPhone(await unlinkScheduledArticles(post.body ?? ""), site) + rawTail : "";
 const { Content } = await render(post);
 
 const html = prepare(
