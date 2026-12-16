@@ -100,7 +100,7 @@ export const siteInfo: SiteInfo = {
   ],
   googleReviewsLink: "https://search.google.com/local/writereview?placeid=ChIJL7T2x_LDwogRTN_OcWRPUxg",
   googleWidgetId: "ChIJL7T2x_LDwogRTN_OcWRPUxg",
-  url: "https://www.wellswoodah.com",
+  url: "https://wellswoodah.com",
   logoColor: "/images/site/633c5d5be259e1fa156172f1_New_Logo.svg",
   logoWhite: "/images/site/61a98c301b40a3679c6739c5_logo-white.svg",
 };
